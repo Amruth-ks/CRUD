@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>Minimal UI</title>
+
+    <style>
+        /* RESET */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Inter", sans-serif;
+        }
+
+        body {
+            height: 100vh;
+            background: #0f0f0f;
+            color: #ffffff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+
+        /* CONTAINER */
+        .card {
+            background: #151515;
+            padding: 3rem 4rem;
+            border-radius: 16px;
+            text-align: center;
+            animation: fadeUp 1.2s ease forwards;
+        }
+
+        h1 {
+            font-size: 2.2rem;
+            font-weight: 600;
+            letter-spacing: -1px;
+        }
+
+        p {
+            margin-top: 1rem;
+            font-size: 1rem;
+            color: #a1a1a1;
+            animation: fadeIn 2s ease forwards;
+        }
+
+        /* BUTTON */
+        .btn {
+            margin-top: 2rem;
+            padding: 12px 28px;
+            border-radius: 30px;
+            border: none;
+            background: #ffffff;
+            color: #000000;
+            font-size: 0.9rem;
+            cursor: pointer;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .btn:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 25px rgba(255,255,255,0.15);
+        }
+
+        /* ANIMATIONS */
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="card">
+        <h1>Minimal Design</h1>
+        <p>Simple. Clean. Focused.</p>
+        <button class="btn">Get Started</button>
+    </div>
+</body>
+</html>
